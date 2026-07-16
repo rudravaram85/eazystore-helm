@@ -4,6 +4,6 @@ on:
  push:
 jobs:
    test:
-      uses: ./.github/workflows/test/yml
+      uses: ./.github/workflows/test.yml
       with:
          python-version: "3.12"
